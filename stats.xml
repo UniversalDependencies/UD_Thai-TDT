@@ -33,12 +33,11 @@
     <tag name="X">2</tag><!-- ที่, หน้า -->
   </tags>
   <!-- Statistics of features and values. The comments show the most frequent word forms. -->
-  <feats unique="19">
+  <feats unique="18">
     <feat name="Abbr" value="Yes" upos="NOUN,PROPN">109</feat><!-- กมธ., พ.ร.บ., พล.ต.ต., ส.ส., ก.ตร., น., นพ., น.ส., สส., ส.ค. -->
     <feat name="ExtPos" value="ADJ" upos="SYM">3</feat><!-- ๆ -->
     <feat name="ExtPos" value="ADV" upos="SYM">2</feat><!-- ๆ -->
     <feat name="ExtPos" value="PROPN" upos="NOUN,PROPN,SYM,VERB">72</feat><!-- ไทย, บ้า, ประชาชน, สร้าง, ภูมิใจ, สลาก, แก้, การ, Learn, Project -->
-    <feat name="ExtPos" value="VERB" upos="SYM">1</feat><!-- ๆ -->
     <feat name="Foreign" value="Yes" upos="ADJ,NOUN,PROPN,SYM,VERB">54</feat><!-- สวีเดน, กิโลวัตต์, บิ๊ก, สวิตเซอร์แลนด์, เปอร์เซ็น, เฟซบุ๊ก, แลนด์สไลด์, Project, TikTok, กรีนพีซ -->
     <feat name="NounType" value="Clf" upos="NOUN,SYM">115</feat><!-- คน, เม็ด, ปี, หลัก, ครั้ง, เดือน, ประเทศ, อย่าง, %, กิโลวัตต์ -->
     <feat name="NounType" value="Nmlz" upos="NOUN">194</feat><!-- การ, ความ -->
