@@ -195,7 +195,7 @@
 13	ร่วม	ร่วม	VERB	_	_	12	compound:svc	_	SpaceAfter=No|Gloss=participate in|Translit=
 14	งาน	งาน	NOUN	_	_	13	obl:arg	_	Gloss=event|Translit=
 15	ขณะ	ขณะ	NOUN	_	_	1	obl	_	SpaceAfter=No|Gloss=moment|Translit=
-16	ที่	ที่	PRON	_	_	21	obl	_	SpaceAfter=No|Gloss=that(REL)|Translit=
+16	ที่	ที่	PRON	_	PronType=Rel	21	obl	_	SpaceAfter=No|Gloss=that(REL)|Translit=
 17	ประชาชน	ประชาชน	NOUN	_	_	21	nsubj	_	SpaceAfter=No|Gloss=population|Translit=
 18	คน	คน	NOUN	_	_	17	appos	_	CorrectSpaceAfter=No|Gloss=person|Translit=
 19	กทม.	กทม.	PROPN	_	Abbr=Yes	18	nmod	_	SpaceAfter=No|Gloss=Bangkok|Translit=
@@ -233,7 +233,7 @@
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_10
 # text = เมื่อมีบุคคล 3-4 คน มาถือแผ่นป้ายพร้อมเขียนข้อความ เช่น "ทำได้จริง? นโยบายใกล้กาว, หยุดบ่อนทำลายชาติ" ก่อนจะถูกเชิญตัวออกจากงาน 
 # text_en = 
-# tokenised_text = เมื่อ มี บุคคล 3 - 4 คน มา ถือ แผ่น ป้าย พร้อม เขียน ข้อความ เช่น " ทำ ได้ จริง? นโยบาย ใกล้ กาว, หยุด บ่อนทำลาย ชาติ " ก่อน จะ ถูก เชิญ ตัว ออก จาก งาน
+# tokenised_text = เมื่อ มี บุคคล 3 - 4 คน มา ถือ แผ่น ป้าย พร้อม เขียน ข้อความ เช่น " ทำ ได้ จริง ? นโยบาย ใกล้ กาว, หยุด บ่อนทำลาย ชาติ " ก่อน จะ ถูก เชิญ ตัว ออก จาก งาน
 # tokenised_translit =
 # tokenised_transcript =
 # phrase_type = sentence
@@ -329,49 +329,49 @@
 # genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
-1	สำหรับ	สำหรับ	ADP	_	_	2	case	_	SpaceAfter=No|Gloss=for|Translit=
-2	ว่าที่	ว่าที่	NOUN	_	_	12	obl	_	SpaceAfter=No|Gloss=|Translit=
+1	สำหรับ	สำหรับ	ADP	_	_	2	case	_	Gloss=for|Translit=
+2	ว่าที่	ว่าที่	NOUN	_	_	12	obl	_	SpaceAfter=No|Gloss=prospective|Translit=
 3	ผู้	ผู้	NOUN	_	_	2	nmod	_	SpaceAfter=No|Gloss=person|Translit=
-4	สมัคร	สมัคร	VERB	_	_	3	acl	_	SpaceAfter=No|Gloss=apply|Translit=
-5	ส.ส.	สส.	NOUN	_	Abbr=Yes	4	obl:arg	_	SpaceAfter=No|Gloss=|Translit=
-6	ทั้ง	ทั้ง	DET	_	_	7	det	_	SpaceAfter=No|Gloss=|Translit=
-7	33	33	NUM	_	_	5	nummod	_	SpaceAfter=No|Gloss=33|Translit=
-8	เขต	เขต	NOUN	_	NounType=Clf	7	clf	_	SpaceAfter=No|Gloss=district|Translit=
+4	สมัคร	สมัคร	VERB	_	_	3	acl	_	Gloss=apply|Translit=
+5	ส.ส.	สส.	NOUN	_	Abbr=Yes	4	obl:arg	_	SpaceAfter=No|Gloss=Member of the House of Representatives|Translit=
+6	ทั้ง	ทั้ง	DET	_	_	7	det	_	Gloss=all|Translit=
+7	33	33	NUM	_	_	5	nummod	_	Gloss=33|Translit=
+8	เขต	เขต	NOUN	_	NounType=Clf	7	clf	_	Gloss=district|Translit=
 9	ที่	ที่	PRON	_	_	10	nsubj	_	SpaceAfter=No|Gloss=that(REL)|Translit=
-10	น่า	น่า	VERB	_	_	2	acl:relcl	_	SpaceAfter=No|Gloss=|Translit=
-11	สนใจ	สนใจ	VERB	_	_	10	compound:svc	_	SpaceAfter=No|Gloss=interest|Translit=
+10	น่า	น่า	VERB	_	_	2	acl:relcl	_	SpaceAfter=No|Gloss=invite a certain feeling or action|Translit=
+11	สนใจ	สนใจ	VERB	_	_	10	compound:svc	_	Gloss=be interesting|Translit=
 12	มี	มี	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=have|Translit=
-13	อาทิ	อาทิ	NOUN	_	_	12	nsubj	_	SpaceAfter=No|Gloss=|Translit=
+13	อาทิ	อาทิ	NOUN	_	_	12	nsubj	_	Gloss=example|Translit=
 14	นาย	นาย	NOUN	_	_	13	nmod	_	SpaceAfter=No|Gloss=Mister|Translit=
-15	เท่าพิภพ	เท่าพิภพ	PROPN	_	_	14	nmod	_	SpaceAfter=No|Gloss=|Translit=
-16	ลิ้มจิตรกร	ลิ้มจิตรกร	PROPN	_	_	15	flat	_	SpaceAfter=No|Gloss=|Translit=
+15	เท่าพิภพ	เท่าพิภพ	PROPN	_	_	14	nmod	_	Gloss=Taopiphop|Translit=
+16	ลิ้มจิตรกร	ลิ้มจิตรกร	PROPN	_	_	15	flat	_	Gloss=Limjittrakorn|Translit=
 17	เขต	เขต	NOUN	_	_	14	nmod	_	SpaceAfter=No|Gloss=district|Translit=
-18	ธนบรี	ธนบุรี	PROPN	_	Typo=Yes	17	nmod	_	SpaceAfter=No|Gloss=Thonburi|Translit=
+18	ธนบรี	ธนบุรี	PROPN	_	Typo=Yes	17	nmod	_	Gloss=Thonburi|Translit=
 19	นาย	นาย	NOUN	_	_	14	conj	_	SpaceAfter=No|Gloss=Mister|Translit=
-20	ณัฐชา	ณัฐชา	PROPN	_	_	19	nmod	_	SpaceAfter=No|Gloss=|Translit=
-21	บุญไชยอินสวัสดิ์	บุญไชยอินสวัสดิ์	PROPN	_	_	20	flat	_	SpaceAfter=No|Gloss=|Translit=
+20	ณัฐชา	ณัฐชา	PROPN	_	_	19	nmod	_	Gloss=Nattacha|Translit=
+21	บุญไชยอินสวัสดิ์	บุญไชยอินสวัสดิ์	PROPN	_	_	20	flat	_	Gloss=Boonchaiinsawat|Translit=
 22	เขต	เขต	NOUN	_	_	19	nmod	_	SpaceAfter=No|Gloss=district|Translit=
-23	บางขุนเทียน	บางขุนเทียน	PROPN	_	_	22	nmod	_	SpaceAfter=No|Gloss=|Translit=
+23	บางขุนเทียน	บางขุนเทียน	PROPN	_	_	22	nmod	_	Gloss=Bangkhunthian|Translit=
 24	นาย	นาย	NOUN	_	_	14	conj	_	SpaceAfter=No|Gloss=Mister|Translit=
-25	ปิยรัฐ	ปิยรัฐ	PROPN	_	_	24	nmod	_	SpaceAfter=No|Gloss=|Translit=
-26	จงเทพ	จงเทพ	PROPN	_	_	25	flat	_	SpaceAfter=No|Gloss=|Translit=
+25	ปิยรัฐ	ปิยรัฐ	PROPN	_	_	24	nmod	_	Gloss=Piyarat|Translit=
+26	จงเทพ	จงเทพ	PROPN	_	_	25	flat	_	Gloss=Chongthep|Translit=
 27	เขต	เขต	NOUN	_	_	24	nmod	_	SpaceAfter=No|Gloss=district|Translit=
-28	พระโขนง	พระโขนง	PROPN	_	_	27	nmod	_	SpaceAfter=No|Gloss=|Translit=
-29	-	-	SYM	_	_	30	case	_	SpaceAfter=No|Gloss=|Translit=
-30	บางนา	บางนา	PROPN	_	_	28	nmod	_	SpaceAfter=No|Gloss=Bangna|Translit=
+28	พระโขนง	พระโขนง	PROPN	_	_	27	nmod	_	SpaceAfter=No|Gloss=Phrakhanong|Translit=
+29	-	-	SYM	_	_	30	case	_	SpaceAfter=No|Gloss=to|Translit=
+30	บางนา	บางนา	PROPN	_	_	28	nmod	_	Gloss=Bangna|Translit=
 31	น.ส.	น.ส.	NOUN	_	Abbr=Yes	14	conj	_	SpaceAfter=No|Gloss=Ms.|Translit=
-32	สิริลภัส	สิริลภัส	PROPN	_	_	31	nmod	_	_
-33	กองตระการ	กองตระการ	PROPN	_	_	32	flat	_	SpaceAfter=No|Gloss=|Translit=
+32	สิริลภัส	สิริลภัส	PROPN	_	_	31	nmod	_	Gloss=Sirilapas|Translit=
+33	กองตระการ	กองตระการ	PROPN	_	_	32	flat	_	Gloss=Kongtrakarn|Translit=
 34	หรือ	หรือ	CCONJ	_	_	35	cc	_	SpaceAfter=No|Gloss=or|Translit=
-35	หมิว	หมิว	PROPN	_	_	31	conj	_	SpaceAfter=No|Gloss=|Translit=
-36	นัก	นัก	NOUN	_	_	31	appos	_	SpaceAfter=No|Gloss=|Translit=
-37	แสดง	แสดง	VERB	_	_	36	acl	_	SpaceAfter=No|Gloss=|Translit=
+35	หมิว	หมิว	PROPN	_	_	31	conj	_	Gloss=Mew|Translit=
+36	นัก	นัก	NOUN	_	_	31	appos	_	SpaceAfter=No|Gloss=professional in a field|Translit=
+37	แสดง	แสดง	VERB	_	_	36	acl	_	SpaceAfter=No|Gloss=perform|Translit=
 38	ชื่อ	ชื่อ	NOUN	_	_	36	nmod	_	SpaceAfter=No|Gloss=name|Translit=
-39	ดัง	ดัง	VERB	_	_	38	acl	_	SpaceAfter=No|Gloss=loud|Translit=
+39	ดัง	ดัง	VERB	_	_	38	acl	_	Gloss=be famous|Translit=
 40	เขต	เขต	NOUN	_	_	31	nmod	_	SpaceAfter=No|Gloss=district|Translit=
-41	บางกะปิ	บางกะปิ	PROPN	_	_	40	nmod	_	SpaceAfter=No|Gloss=|Translit=
-42	เป็น	เป็น	ADP	_	_	43	case	_	SpaceAfter=No|Gloss=|Translit=
-43	ต้น	ต้น	NOUN	_	_	13	nmod	_	_
+41	บางกะปิ	บางกะปิ	PROPN	_	_	40	nmod	_	Gloss=Bangkapi|Translit=
+42	เป็น	เป็น	ADP	_	_	43	case	_	SpaceAfter=No|Gloss=as|Translit=
+43	ต้น	ต้น	NOUN	_	_	13	nmod	_	Gloss=beginning|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_13
 # text = นายพิธา กล่าวปราศรัยบนเวทีตอนหนึ่งว่า วันนี้ ตนไม่สามารถปราศรัยแบบดุเดือดเหมือนทุกครั้งแล้ว เพราะเป็นเหยื่อของฝุ่น PM 2.5 คุณหมอให้งดใช้เสียง
@@ -381,43 +381,43 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	นาย	นาย	NOUN	_	_	3	nsubj	_	SpaceAfter=No|Gloss=Mister|Translit=
-2	พิธา	พิธา	PROPN	_	_	1	nmod	_	SpaceAfter=No|Gloss=|Translit=
+2	พิธา	พิธา	PROPN	_	_	1	nmod	_	Gloss=Pita|Translit=
 3	กล่าว	กล่าว	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=say|Translit=
-4	ปราศรัย	ปราศรัย	VERB	_	_	3	compound:svc	_	SpaceAfter=No|Gloss=|Translit=
+4	ปราศรัย	ปราศรัย	VERB	_	_	3	compound:svc	_	SpaceAfter=No|Gloss=give a speech|Translit=
 5	บน	บน	ADP	_	_	6	case	_	SpaceAfter=No|Gloss=on|Translit=
 6	เวที	เวที	NOUN	_	_	3	obl	_	SpaceAfter=No|Gloss=stage|Translit=
-7	ตอน	ตอน	NOUN	_	NounType=Clf	3	obj	_	SpaceAfter=No|Gloss=|Translit=
+7	ตอน	ตอน	NOUN	_	NounType=Clf	3	obj	_	SpaceAfter=No|Gloss=section|Translit=
 8	หนึ่ง	หนึ่ง	NUM	_	_	7	nummod	_	SpaceAfter=No|Gloss=one|Translit=
-9	ว่า	ว่า	SCONJ	_	_	14	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
+9	ว่า	ว่า	SCONJ	_	_	14	mark	_	Gloss=that(COMP)|Translit=
 10	วัน	วัน	NOUN	_	_	14	obl	_	SpaceAfter=No|Gloss=day|Translit=
-11	นี้	นี้	ADJ	_	_	10	amod	_	SpaceAfter=No|Gloss=this(DEM)|Translit=
-12	ตน	ตน	PRON	_	Person=1|PronType=Prs	14	nsubj	_	SpaceAfter=No|Gloss=|Translit=
+11	นี้	นี้	ADJ	_	_	10	amod	_	Gloss=this(DEM)|Translit=
+12	ตน	ตน	PRON	_	Person=1|PronType=Prs	14	nsubj	_	SpaceAfter=No|Gloss=I|Translit=
 13	ไม่	ไม่	ADV	_	_	14	advmod	_	SpaceAfter=No|Gloss=not|Translit=
-14	สามารถ	สามารถ	VERB	_	_	3	ccomp	_	SpaceAfter=No|Gloss=|Translit=
-15	ปราศรัย	ปราศรัย	VERB	_	_	14	xcomp	_	SpaceAfter=No|Gloss=|Translit=
-16	แบบ	แบบ	NOUN	_	_	15	obl	_	SpaceAfter=No|Gloss=|Translit=
-17	ดุเดือด	ดุเดือด	VERB	_	_	16	acl	_	SpaceAfter=No|Gloss=|Translit=
-18	เหมือน	เหมือน	ADP	_	_	20	case	_	SpaceAfter=No|Gloss=|Translit=
+14	สามารถ	สามารถ	VERB	_	_	3	ccomp	_	SpaceAfter=No|Gloss=be able to|Translit=
+15	ปราศรัย	ปราศรัย	VERB	_	_	14	xcomp	_	SpaceAfter=No|Gloss=give a speech|Translit=
+16	แบบ	แบบ	NOUN	_	_	15	obl	_	SpaceAfter=No|Gloss=style|Translit=
+17	ดุเดือด	ดุเดือด	VERB	_	_	16	acl	_	SpaceAfter=No|Gloss=be intense|Translit=
+18	เหมือน	เหมือน	ADP	_	_	20	case	_	SpaceAfter=No|Gloss=as|Translit=
 19	ทุก	ทุก	DET	_	_	20	det	_	SpaceAfter=No|Gloss=every|Translit=
 20	ครั้ง	ครั้ง	NOUN	_	NounType=Clf	15	obl	_	SpaceAfter=No|Gloss=time|Translit=
-21	แล้ว	แล้ว	ADV	_	_	14	advmod	_	SpaceAfter=No|Gloss=|Translit=
+21	แล้ว	แล้ว	ADV	_	_	14	advmod	_	Gloss=previously|Translit=
 22	เพราะ	เพราะ	ADP	_	_	24	mark	_	SpaceAfter=No|Gloss=because|Translit=
-23	เป็น	เป็น	AUX	_	_	24	cop	_	SpaceAfter=No|Gloss=BE|Translit=
-24	เหยื่อ	เหยื่อ	NOUN	_	_	14	advcl	_	SpaceAfter=No|Gloss=|Translit=
+23	เป็น	เป็น	AUX	_	_	24	cop	_	SpaceAfter=No|Gloss=be|Translit=
+24	เหยื่อ	เหยื่อ	NOUN	_	_	14	advcl	_	SpaceAfter=No|Gloss=victim|Translit=
 25	ของ	ของ	ADP	_	_	26	case	_	SpaceAfter=No|Gloss=of|Translit=
-26	ฝุ่น	ฝุ่น	NOUN	_	_	24	nmod	_	SpaceAfter=No|Gloss=dust|Translit=
-27	PM	PM	NOUN	_	Foreign=Yes	26	nmod	_	SpaceAfter=No|Gloss=|Translit=
-28	2.5	2.5	NUM	_	_	27	nmod	_	SpaceAfter=No|Gloss=2.5|Translit=
-29	คุณ	คุณ	NOUN	_	_	31	nsubj	_	SpaceAfter=No|Gloss=|Translit=
+26	ฝุ่น	ฝุ่น	NOUN	_	_	24	nmod	_	Gloss=dust|Translit=
+27	PM	PM	NOUN	_	Foreign=Yes	26	nmod	_	Gloss=particulate matter|Translit=
+28	2.5	2.5	NUM	_	_	27	nmod	_	Gloss=2.5|Translit=
+29	คุณ	คุณ	NOUN	_	Polite=Form	31	nsubj	_	SpaceAfter=No|Gloss=you(used as a courtesy title)|Translit=
 30	หมอ	หมอ	NOUN	_	_	29	nmod	_	SpaceAfter=No|Gloss=doctor|Translit=
 31	ให้	ให้	VERB	_	_	24	advcl	_	SpaceAfter=No|Gloss=give|Translit=
-32	งด	งด	VERB	_	_	31	compound:svc	_	SpaceAfter=No|Gloss=|Translit=
+32	งด	งด	VERB	_	_	31	compound:svc	_	SpaceAfter=No|Gloss=abstain from|Translit=
 33	ใช้	ใช้	VERB	_	_	32	compound:svc	_	SpaceAfter=No|Gloss=use|Translit=
-34	เสียง	เสียง	NOUN	_	_	33	obj	_	SpaceAfter=No|Gloss=voice|Translit=
+34	เสียง	เสียง	NOUN	_	_	33	obj	_	Gloss=voice|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_14
 # text = วันนี้ถอดสายน้ำเกลือออกมาพบปะกับประชาชน 
@@ -427,20 +427,20 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	วัน	วัน	NOUN	_	_	3	obl	_	SpaceAfter=No|Gloss=day|Translit=
 2	นี้	นี้	ADJ	_	_	1	amod	_	SpaceAfter=No|Gloss=this(DEM)|Translit=
-3	ถอด	ถอด	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=take off|Translit=
-4	สาย	สาย	NOUN	_	_	3	obj	_	SpaceAfter=No|Gloss=|Translit=
+3	ถอด	ถอด	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=remove|Translit=
+4	สาย	สาย	NOUN	_	_	3	obj	_	SpaceAfter=No|Gloss=line|Translit=
 5	น้ำ	น้ำ	NOUN	_	_	4	nmod	_	SpaceAfter=No|Gloss=water|Translit=
 6	เกลือ	เกลือ	NOUN	_	_	5	nmod	_	SpaceAfter=No|Gloss=salt|Translit=
-7	ออก	ออก	VERB	_	_	3	advcl	_	SpaceAfter=No|Gloss=|Translit=
+7	ออก	ออก	VERB	_	_	3	advcl	_	SpaceAfter=No|Gloss=go out|Translit=
 8	มา	มา	VERB	_	_	3	advcl	_	SpaceAfter=No|Gloss=come|Translit=
-9	พบปะ	พบปะ	VERB	_	_	8	compound:svc	_	SpaceAfter=No|Gloss=meet|Translit=
+9	พบปะ	พบปะ	VERB	_	_	8	compound:svc	_	SpaceAfter=No|Gloss=meet with|Translit=
 10	กับ	กับ	ADP	_	_	11	case	_	SpaceAfter=No|Gloss=with|Translit=
-11	ประชาชน	ประชาชน	NOUN	_	_	9	obl	_	SpaceAfter=No|Gloss=population|Translit=
+11	ประชาชน	ประชาชน	NOUN	_	_	9	obl	_	Gloss=population|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_15
 # text = และในการเลือกตั้งปี 66 ครั้งนี้คือการเลือกตั้งเพื่อการเดิมพัน เป็นการเลือกตั้งเพื่อการเปลี่ยนแปลงประเทศ ฉะนั้นท่านต้องกาเลือกก้าวไกล
@@ -450,37 +450,37 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	และ	และ	ADV	_	_	16	advmod	_	SpaceAfter=No|Gloss=and|Translit=
 2	ใน	ใน	ADP	_	_	3	case	_	SpaceAfter=No|Gloss=in|Translit=
 3	การ	การ	NOUN	_	NounType=Nmlz	16	obl	_	SpaceAfter=No|Gloss=a thing to be done(nominalizer)|Translit=
 4	เลือกตั้ง	เลือกตั้ง	VERB	_	_	3	acl	_	SpaceAfter=No|Gloss=elect|Translit=
-5	ปี	ปี	NOUN	_	_	3	nmod	_	SpaceAfter=No|Gloss=year|Translit=
-6	66	66	NUM	_	_	5	nmod	_	SpaceAfter=No|Gloss=66|Translit=
-7	ครั้ง	ครั้ง	NOUN	_	_	3	nmod	_	SpaceAfter=No|Gloss=|Translit=
-8	นี้	นี้	ADJ	_	_	7	amod	_	SpaceAfter=No|Gloss=this|Translit=
-9	คือ	คือ	CCONJ	_	_	10	cc	_	SpaceAfter=No|Gloss=|Translit=
+5	ปี	ปี	NOUN	_	_	3	nmod	_	Gloss=year|Translit=
+6	66	66	NUM	_	_	5	nmod	_	Gloss=66|Translit=
+7	ครั้ง	ครั้ง	NOUN	_	NounType=Clf	3	clf	_	SpaceAfter=No|Gloss=occasion|Translit=
+8	นี้	นี้	ADJ	_	_	7	amod	_	SpaceAfter=No|Gloss=this(DEM)|Translit=
+9	คือ	คือ	CCONJ	_	_	10	cc	_	SpaceAfter=No|Gloss=namely|Translit=
 10	การ	การ	NOUN	_	NounType=Nmlz	3	conj	_	SpaceAfter=No|Gloss=a thing to be done(nominalizer)|Translit=
 11	เลือกตั้ง	เลือกตั้ง	VERB	_	_	10	acl	_	SpaceAfter=No|Gloss=elect|Translit=
 12	เพื่อ	เพื่อ	ADP	_	_	13	case	_	SpaceAfter=No|Gloss=for|Translit=
 13	การ	การ	NOUN	_	NounType=Nmlz	10	nmod	_	SpaceAfter=No|Gloss=a thing to be done(nominalizer)|Translit=
-14	เดิมพัน	เดิมพัน	VERB	_	_	13	acl	_	SpaceAfter=No|Gloss=|Translit=
-15	เป็น	เป็น	AUX	_	_	16	cop	_	SpaceAfter=No|Gloss=BE|Translit=
+14	เดิมพัน	เดิมพัน	VERB	_	_	13	acl	_	Gloss=gamble|Translit=
+15	เป็น	เป็น	AUX	_	_	16	cop	_	SpaceAfter=No|Gloss=be|Translit=
 16	การ	การ	NOUN	_	NounType=Nmlz	0	root	_	SpaceAfter=No|Gloss=a thing to be done(nominalizer)|Translit=
 17	เลือกตั้ง	เลือกตั้ง	VERB	_	_	16	acl	_	SpaceAfter=No|Gloss=elect|Translit=
 18	เพื่อ	เพื่อ	ADP	_	_	19	case	_	SpaceAfter=No|Gloss=for|Translit=
 19	การ	การ	NOUN	_	NounType=Nmlz	16	nmod	_	SpaceAfter=No|Gloss=a thing to be done(nominalizer)|Translit=
 20	เปลี่ยนแปลง	เปลี่ยนแปลง	VERB	_	_	19	acl	_	SpaceAfter=No|Gloss=change|Translit=
-21	ประเทศ	ประเทศ	NOUN	_	_	20	obj	_	SpaceAfter=No|Gloss=country|Translit=
-22	ฉะนั้น	ฉะนั้น	ADV	_	_	24	advmod	_	SpaceAfter=No|Gloss=|Translit=
-23	ท่าน	ท่าน	PRON	_	Person=2|PronType=Prs	24	nsubj	_	SpaceAfter=No|Gloss=you|Translit=
+21	ประเทศ	ประเทศ	NOUN	_	_	20	obj	_	Gloss=country|Translit=
+22	ฉะนั้น	ฉะนั้น	ADV	_	_	24	advmod	_	SpaceAfter=No|Gloss=therefore|Translit=
+23	ท่าน	ท่าน	PRON	_	Person=2|Polite=Form|PronType=Prs	24	nsubj	_	SpaceAfter=No|Gloss=you|Translit=
 24	ต้อง	ต้อง	VERB	_	_	16	advcl	_	SpaceAfter=No|Gloss=must|Translit=
-25	กา	กา	VERB	_	_	24	xcomp	_	SpaceAfter=No|Gloss=|Translit=
+25	กา	กา	VERB	_	_	24	xcomp	_	SpaceAfter=No|Gloss=mark a ballot|Translit=
 26	เลือก	เลือก	VERB	_	_	25	conj	_	SpaceAfter=No|Gloss=choose|Translit=
-27	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	25	obj	_	SpaceAfter=No|Gloss=|Translit=
-28	ไกล	ไกล	VERB	_	_	27	advcl	_	SpaceAfter=No|Gloss=far|Translit=
+27	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	25	obj	_	SpaceAfter=No|Gloss=tread|Translit=
+28	ไกล	ไกล	VERB	_	_	27	advcl	_	Gloss=be far|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_16
 # text = จากนั้น นายพิธา ให้สัมภาษณ์ว่า กทม.เป็นพื้นที่ยุทธศาสตร์ของ ก้าวไกล โดยการเลือกตั้งในปี 2562 ได้คะแนนป๊อบปูลาร์โหวตใน กทม. 8 แสนคะแนน
@@ -490,38 +490,38 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	จาก	จาก	ADP	_	_	2	case	_	SpaceAfter=No|Gloss=from|Translit=
-2	นั้น	นั้น	PRON	_	_	5	obl	_	SpaceAfter=No|Gloss=that|Translit=
+2	นั้น	นั้น	PRON	_	PronType=Dem	5	obl	_	Gloss=that|Translit=
 3	นาย	นาย	NOUN	_	_	5	nsubj	_	SpaceAfter=No|Gloss=Mister|Translit=
-4	พิธา	พิธา	PROPN	_	_	3	nmod	_	SpaceAfter=No|Gloss=|Translit=
+4	พิธา	พิธา	PROPN	_	_	3	nmod	_	Gloss=Pita|Translit=
 5	ให้	ให้	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=give|Translit=
 6	สัมภาษณ์	สัมภาษณ์	VERB	_	_	5	compound:svc	_	SpaceAfter=No|Gloss=interview|Translit=
-7	ว่า	ว่า	SCONJ	_	_	10	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
+7	ว่า	ว่า	SCONJ	_	_	10	mark	_	Gloss=that(COMP)|Translit=
 8	กทม.	กทม.	PROPN	_	Abbr=Yes	10	nsubj	_	SpaceAfter=No|Gloss=Bangkok|Translit=
 9	เป็น	เป็น	AUX	_	_	10	cop	_	SpaceAfter=No|Gloss=be|Translit=
-10	พื้นที่	พื้นที่	NOUN	_	_	6	ccomp	_	SpaceAfter=No|Gloss=|Translit=
+10	พื้นที่	พื้นที่	NOUN	_	_	6	ccomp	_	SpaceAfter=No|Gloss=area|Translit=
 11	ยุทธศาสตร์	ยุทธศาสตร์	NOUN	_	_	10	nmod	_	SpaceAfter=No|Gloss=|Translit=
-12	ของ	ของ	ADP	_	_	13	case	_	SpaceAfter=No|Gloss=of|Translit=
-13	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	10	nmod	_	SpaceAfter=No|Gloss=|Translit=
-14	ไกล	ไกล	VERB	_	_	13	advcl	_	SpaceAfter=No|Gloss=be far|Translit=
+12	ของ	ของ	ADP	_	_	13	case	_	CorrectSpaceAfter=No|Gloss=of|Translit=
+13	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	10	nmod	_	SpaceAfter=No|Gloss=tread|Translit=
+14	ไกล	ไกล	VERB	_	_	13	advcl	_	Gloss=be far|Translit=
 15	โดย	โดย	SCONJ	_	_	21	mark	_	SpaceAfter=No|Gloss=with|Translit=
 16	การ	การ	NOUN	_	NounType=Nmlz	21	obl	_	SpaceAfter=No|Gloss=a thing to be done(nominalizer)|Translit=
 17	เลือกตั้ง	เลือกตั้ง	VERB	_	_	16	acl	_	SpaceAfter=No|Gloss=elect|Translit=
 18	ใน	ใน	ADP	_	_	19	case	_	SpaceAfter=No|Gloss=in|Translit=
-19	ปี	ปี	NOUN	_	_	16	nmod	_	SpaceAfter=No|Gloss=year|Translit=
-20	2562	2562	NUM	_	_	19	nmod	_	SpaceAfter=No|Gloss=2562|Translit=
+19	ปี	ปี	NOUN	_	_	16	nmod	_	Gloss=year|Translit=
+20	2562	2562	NUM	_	_	19	nmod	_	Gloss=2562|Translit=
 21	ได้	ได้	VERB	_	_	10	advcl	_	SpaceAfter=No|Gloss=get|Translit=
-22	คะแนน	คะแนน	NOUN	_	_	21	obl:arg	_	SpaceAfter=No|Gloss=|Translit=
+22	คะแนน	คะแนน	NOUN	_	_	21	obl:arg	_	SpaceAfter=No|Gloss=score|Translit=
 23	ป๊อบปูลาร์	ป๊อบปูลาร์	ADJ	_	Foreign=Yes	24	amod	_	SpaceAfter=No|Gloss=popular|Translit=
 24	โหวต	โหวต	NOUN	_	Foreign=Yes	22	nmod	_	SpaceAfter=No|Gloss=vote|Translit=
-25	ใน	ใน	ADP	_	_	26	case	_	SpaceAfter=No|Gloss=in|Translit=
-26	กทม.	กทม.	PROPN	_	Abbr=Yes	22	nmod	_	SpaceAfter=No|Gloss=Bangkok|Translit=
-27	8	8	NUM	_	_	22	nummod	_	SpaceAfter=No|Gloss=8|Translit=
+25	ใน	ใน	ADP	_	_	26	case	_	CorrectSpaceAfter=No|Gloss=in|Translit=
+26	กทม.	กทม.	PROPN	_	Abbr=Yes	22	nmod	_	Gloss=Bangkok|Translit=
+27	8	8	NUM	_	_	22	nummod	_	Gloss=8|Translit=
 28	แสน	แสน	NUM	_	_	27	flat	_	SpaceAfter=No|Gloss=one hundred thousand|Translit=
-29	คะแนน	คะแนน	NOUN	_	NounType=Clf	27	clf	_	SpaceAfter=No|Gloss=|Translit=
+29	คะแนน	คะแนน	NOUN	_	NounType=Clf	27	clf	_	Gloss=score|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_17
 # text = ดังนั้นทั้ง 33 เขต ในกทม. จึงเป็นพื้นที่ที่เราหวังผลทั้งหมด 
@@ -531,24 +531,24 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
-1	ดัง	ดัง	ADP	_	_	2	case	_	SpaceAfter=No|Gloss=|Translit=
-2	นั้น	นั้น	PRON	_	_	10	obl	_	SpaceAfter=No|Gloss=that|Translit=
-3	ทั้ง	ทั้ง	DET	_	_	4	det	_	SpaceAfter=No|Gloss=|Translit=
-4	33	33	NUM	_	_	10	nsubj	_	SpaceAfter=No|Gloss=33|Translit=
-5	เขต	เขต	NOUN	_	NounType=Clf	4	clf	_	SpaceAfter=No|Gloss=district|Translit=
+1	ดัง	ดัง	ADP	_	_	2	case	_	SpaceAfter=No|Gloss=as|Translit=
+2	นั้น	นั้น	PRON	_	PronType=Dem	10	obl	_	SpaceAfter=No|Gloss=that|Translit=
+3	ทั้ง	ทั้ง	DET	_	_	4	det	_	Gloss=all|Translit=
+4	33	33	NUM	_	_	10	nsubj	_	Gloss=33|Translit=
+5	เขต	เขต	NOUN	_	NounType=Clf	4	clf	_	CorrectSpaceAfter=No|Gloss=district|Translit=
 6	ใน	ใน	ADP	_	_	7	case	_	SpaceAfter=No|Gloss=in|Translit=
 7	กทม.	กทม.	PROPN	_	Abbr=Yes	4	nmod	_	SpaceAfter=No|Gloss=Bangkok|Translit=
-8	จึง	จึง	ADV	_	_	10	advmod	_	SpaceAfter=No|Gloss=|Translit=
-9	เป็น	เป็น	AUX	_	_	10	cop	_	SpaceAfter=No|Gloss=BE|Translit=
-10	พื้นที่	พื้นที่	NOUN	_	_	0	root	_	SpaceAfter=No|Gloss=|Translit=
-11	ที่	ที่	PRON	_	_	13	obl	_	SpaceAfter=No|Gloss=that(REL)|Translit=
+8	จึง	จึง	ADV	_	_	10	advmod	_	SpaceAfter=No|Gloss=therefore|Translit=
+9	เป็น	เป็น	AUX	_	_	10	cop	_	SpaceAfter=No|Gloss=be|Translit=
+10	พื้นที่	พื้นที่	NOUN	_	_	0	root	_	SpaceAfter=No|Gloss=area|Translit=
+11	ที่	ที่	PRON	_	PronType=Rel	13	obl	_	SpaceAfter=No|Gloss=that(REL)|Translit=
 12	เรา	เรา	PRON	_	Person=1|PronType=Prs	13	nsubj	_	SpaceAfter=No|Gloss=we|Translit=
-13	หวัง	หวัง	VERB	_	_	10	acl:relcl	_	SpaceAfter=No|Gloss=|Translit=
-14	ผล	ผล	NOUN	_	_	13	obl:arg	_	SpaceAfter=No|Gloss=|Translit=
-15	ทั้งหมด	ทั้งหมด	ADJ	_	_	14	amod	_	SpaceAfter=No|Gloss=|Translit=
+13	หวัง	หวัง	VERB	_	_	10	acl:relcl	_	SpaceAfter=No|Gloss=hope|Translit=
+14	ผล	ผล	NOUN	_	_	13	obl:arg	_	SpaceAfter=No|Gloss=result|Translit=
+15	ทั้งหมด	ทั้งหมด	ADJ	_	_	14	amod	_	Gloss=entire|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_18
 # text = เป็นเขตที่เราหวังที่จะรักษาเขตเดิม และเพิ่มเติมเขตใหม่
@@ -558,24 +558,24 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
-1	เป็น	เป็น	AUX	_	_	2	cop	_	SpaceAfter=No|Gloss=BE|Translit=
+1	เป็น	เป็น	AUX	_	_	2	cop	_	SpaceAfter=No|Gloss=be|Translit=
 2	เขต	เขต	NOUN	_	_	0	root	_	SpaceAfter=No|Gloss=district|Translit=
-3	ที่	ที่	PRON	_	_	5	obl:arg	_	SpaceAfter=No|Gloss=that(REL)|Translit=
+3	ที่	ที่	PRON	_	PronType=Rel	5	obl:arg	_	SpaceAfter=No|Gloss=that(REL)|Translit=
 4	เรา	เรา	PRON	_	Person=1|PronType=Prs	5	nsubj	_	SpaceAfter=No|Gloss=we|Translit=
-5	หวัง	หวัง	VERB	_	_	2	acl:relcl	_	SpaceAfter=No|Gloss=|Translit=
+5	หวัง	หวัง	VERB	_	_	2	acl:relcl	_	SpaceAfter=No|Gloss=hope|Translit=
 6	ที่	ที่	SCONJ	_	_	8	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
-7	จะ	จะ	ADV	_	_	8	advmod	_	SpaceAfter=No|Gloss=|Translit=
+7	จะ	จะ	ADV	_	_	8	advmod	_	SpaceAfter=No|Gloss=will(express the future time)|Translit=
 8	รักษา	รักษา	VERB	_	_	5	xcomp	_	SpaceAfter=No|Gloss=|Translit=
 9	เขต	เขต	NOUN	_	_	8	obj	_	SpaceAfter=No|Gloss=district|Translit=
-10	เดิม	เดิม	ADJ	_	_	9	amod	_	SpaceAfter=No|Gloss=|Translit=
+10	เดิม	เดิม	ADJ	_	_	9	amod	_	CorrectSpaceAfter=No|Gloss=|Translit=
 11	และ	และ	CCONJ	_	_	12	cc	_	SpaceAfter=No|Gloss=and|Translit=
-12	เพิ่ม	เพิ่ม	VERB	_	_	8	conj	_	SpaceAfter=No|Gloss=|Translit=
-13	เติม	เติม	VERB	_	_	12	flat	_	SpaceAfter=No|Gloss=|Translit=
+12	เพิ่ม	เพิ่ม	VERB	_	_	8	conj	_	SpaceAfter=No|Gloss=increase|Translit=
+13	เติม	เติม	VERB	_	_	12	flat	_	SpaceAfter=No|Gloss=add|Translit=
 14	เขต	เขต	NOUN	_	_	12	obj	_	SpaceAfter=No|Gloss=district|Translit=
-15	ใหม่	ใหม่	VERB	_	_	14	acl	_	SpaceAfter=No|Gloss=new|Translit=
+15	ใหม่	ใหม่	VERB	_	_	14	acl	_	Gloss=be new|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_19
 # text = เมื่อถามว่า จุดเด่นในพื้นที่ กทม.ของพรรคก้าวไกล คืออะไร
@@ -585,23 +585,23 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
-1	เมื่อ	เมื่อ	NOUN	_	_	2	obl	_	SpaceAfter=No|Gloss=|Translit=
+1	เมื่อ	เมื่อ	NOUN	_	_	2	obl	_	SpaceAfter=No|Gloss=session|Translit=
 2	ถาม	ถาม	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=ask|Translit=
-3	ว่า	ว่า	SCONJ	_	_	4	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
-4	จุด	จุด	NOUN	_	_	2	ccomp	_	SpaceAfter=No|Gloss=|Translit=
-5	เด่น	เด่น	VERB	_	_	4	acl	_	SpaceAfter=No|Gloss=outstanding|Translit=
+3	ว่า	ว่า	SCONJ	_	_	4	mark	_	Gloss=that(COMP)|Translit=
+4	จุด	จุด	NOUN	_	_	2	ccomp	_	SpaceAfter=No|Gloss=point|Translit=
+5	เด่น	เด่น	VERB	_	_	4	acl	_	SpaceAfter=No|Gloss=be outstanding|Translit=
 6	ใน	ใน	ADP	_	_	7	case	_	SpaceAfter=No|Gloss=in|Translit=
-7	พื้นที่	พื้นที่	NOUN	_	_	4	nmod	_	SpaceAfter=No|Gloss=|Translit=
+7	พื้นที่	พื้นที่	NOUN	_	_	4	nmod	_	CorrectSpaceAfter=No|Gloss=area|Translit=
 8	กทม.	กทม.	PROPN	_	Abbr=Yes	7	nmod	_	SpaceAfter=No|Gloss=Bangkok|Translit=
 9	ของ	ของ	ADP	_	_	10	case	_	SpaceAfter=No|Gloss=of|Translit=
 10	พรรค	พรรค	NOUN	_	_	4	nmod	_	SpaceAfter=No|Gloss=party|Translit=
-11	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	10	nmod	_	SpaceAfter=No|Gloss=|Translit=
-12	ไกล	ไกล	VERB	_	_	11	advcl	_	SpaceAfter=No|Gloss=far|Translit=
-13	คือ	คือ	CCONJ	_	_	14	cc	_	SpaceAfter=No|Gloss=|Translit=
-14	อะไร	อะไร	PRON	_	_	4	conj	_	SpaceAfter=No|Gloss=what|Translit=
+11	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	10	nmod	_	SpaceAfter=No|Gloss=tread|Translit=
+12	ไกล	ไกล	VERB	_	_	11	advcl	_	CorrectSpaceAfter=No|Gloss=be far|Translit=
+13	คือ	คือ	CCONJ	_	_	14	cc	_	SpaceAfter=No|Gloss=namely|Translit=
+14	อะไร	อะไร	PRON	_	_	4	conj	_	Gloss=what|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_20
 # text = นายพิธา กล่าวว่า จุดเด่นก็คือแคนดิเดต นายกฯ และนโยบายที่จับต้องได้ 
@@ -611,26 +611,26 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	นาย	นาย	NOUN	_	_	3	nsubj	_	SpaceAfter=No|Gloss=Mister|Translit=
-2	พิธา	พิธา	PROPN	_	_	1	nmod	_	SpaceAfter=No|Gloss=|Translit=
+2	พิธา	พิธา	PROPN	_	_	1	nmod	_	CorrectSpaceAfter=No|Gloss=Pita|Translit=
 3	กล่าว	กล่าว	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=say|Translit=
-4	ว่า	ว่า	SCONJ	_	_	5	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
+4	ว่า	ว่า	SCONJ	_	_	5	mark	_	Gloss=that(COMP)|Translit=
 5	จุด	จุด	NOUN	_	_	3	ccomp	_	SpaceAfter=No|Gloss=|Translit=
 6	เด่น	เด่น	VERB	_	_	5	acl	_	SpaceAfter=No|Gloss=outstanding|Translit=
 7	ก็	ก็	PART	_	_	9	discourse	_	SpaceAfter=No|Gloss=|Translit=
 8	คือ	คือ	CCONJ	_	_	9	cc	_	SpaceAfter=No|Gloss=|Translit=
-9	แคนดิเดต	แคนดิเดต	NOUN	_	Foreign=Yes	5	conj	_	SpaceAfter=No|Gloss=candidate|Translit=
+9	แคนดิเดต	แคนดิเดต	NOUN	_	Foreign=Yes	5	conj	_	CorrectSpaceAfter=No|Gloss=candidate|Translit=
 10	นายก	นายก	NOUN	_	_	9	nmod	_	SpaceAfter=No|Gloss=|Translit=
-11	ฯ	_	SYM	_	_	10	nmod	_	SpaceAfter=No|Gloss=|Translit=
+11	ฯ	_	SYM	_	_	10	nmod	_	Gloss=|Translit=
 12	และ	และ	CCONJ	_	_	13	cc	_	SpaceAfter=No|Gloss=and|Translit=
 13	นโยบาย	นโยบาย	NOUN	_	_	9	conj	_	SpaceAfter=No|Gloss=policy|Translit=
-14	ที่	ที่	PRON	_	_	15	nsubj	_	SpaceAfter=No|Gloss=that(REL)|Translit=
+14	ที่	ที่	PRON	_	PronType=Rel	15	nsubj	_	SpaceAfter=No|Gloss=that(REL)|Translit=
 15	จับ	จับ	VERB	_	_	13	acl:relcl	_	SpaceAfter=No|Gloss=|Translit=
-16	ต้อง	ต้อง	VERB	_	_	15	flat	_	_
-17	ได้	ได้	VERB	_	_	15	advcl	_	SpaceAfter=No|Gloss=|Translit=
+16	ต้อง	ต้อง	VERB	_	_	15	flat	_	SpaceAfter=No|Gloss=|Translit=
+17	ได้	ได้	VERB	_	_	15	advcl	_	Gloss=|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_21
 # text = วันนี้ มีปัญหาฝุ่น PM 2.5 
@@ -640,16 +640,16 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	วัน	วัน	NOUN	_	_	3	obl	_	SpaceAfter=No|Gloss=day|Translit=
-2	นี้	นี้	ADJ	_	_	1	amod	_	SpaceAfter=No|Gloss=this|Translit=
+2	นี้	นี้	ADJ	_	_	1	amod	_	CorrectSpaceAfter=No|Gloss=this|Translit=
 3	มี	มี	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=have|Translit=
 4	ปัญหา	ปัญหา	NOUN	_	_	3	nsubj	_	SpaceAfter=No|Gloss=problem|Translit=
-5	ฝุ่น	ฝุ่น	NOUN	_	_	4	nmod	_	SpaceAfter=No|Gloss=dust|Translit=
-6	PM	PM	NOUN	_	Foreign=Yes	5	nmod	_	SpaceAfter=No|Gloss=|Translit=
-7	2.5	2.5	NUM	_	_	6	nmod	_	SpaceAfter=No|Gloss=2.5|Translit=
+5	ฝุ่น	ฝุ่น	NOUN	_	_	4	nmod	_	Gloss=dust|Translit=
+6	PM	PM	NOUN	_	Foreign=Yes	5	nmod	_	Gloss=|Translit=
+7	2.5	2.5	NUM	_	_	6	nmod	_	Gloss=2.5|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_22
 # text = ซึ่งพรรคก้าวไกลจะผลักดันรถเมล์ไฟฟ้าให้ได้ภายใน 7 ปี
@@ -659,14 +659,14 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	ซึ่ง	ซึ่ง	PART	_	_	6	discourse	_	SpaceAfter=No|Gloss=|Translit=
 2	พรรค	พรรค	NOUN	_	_	6	nsubj	_	SpaceAfter=No|Gloss=party|Translit=
-3	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	2	nmod	_	SpaceAfter=No|Gloss=|Translit=
-4	ไกล	ไกล	VERB	_	_	3	advcl	_	SpaceAfter=No|Gloss=far|Translit=
-5	จะ	จะ	ADV	_	_	6	advmod	_	SpaceAfter=No|Gloss=|Translit=
+3	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	2	nmod	_	SpaceAfter=No|Gloss=tread|Translit=
+4	ไกล	ไกล	VERB	_	_	3	advcl	_	SpaceAfter=No|Gloss=be far|Translit=
+5	จะ	จะ	ADV	_	_	6	advmod	_	SpaceAfter=No|Gloss=will(express the future time)|Translit=
 6	ผลักดัน	ผลักดัน	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=|Translit=
 7	รถ	รถ	NOUN	_	_	6	obj	_	SpaceAfter=No|Gloss=car|Translit=
 8	เมล์	เมล์	NOUN	_	Foreign=Yes	7	nmod	_	SpaceAfter=No|Gloss=mail|Translit=
@@ -674,9 +674,9 @@
 10	ให้	ให้	VERB	_	_	6	xcomp	_	SpaceAfter=No|Gloss=give|Translit=
 11	ได้	ได้	VERB	_	_	10	compound:svc	_	SpaceAfter=No|Gloss=|Translit=
 12	ภาย	ภาย	NOUN	_	_	6	obl	_	SpaceAfter=No|Gloss=|Translit=
-13	ใน	ใน	ADP	_	_	14	case	_	SpaceAfter=No|Gloss=in|Translit=
-14	7	7	NUM	_	_	12	nmod	_	SpaceAfter=No|Gloss=7|Translit=
-15	ปี	ปี	NOUN	_	NounType=Clf	14	clf	_	SpaceAfter=No|Gloss=year|Translit=
+13	ใน	ใน	ADP	_	_	14	case	_	Gloss=in|Translit=
+14	7	7	NUM	_	_	12	nmod	_	Gloss=7|Translit=
+15	ปี	ปี	NOUN	_	NounType=Clf	14	clf	_	Gloss=year|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_23
 # text = รวมทั้งจะเสนอให้มีการเก็บค่าขยะสำหรับทุนใหญ่หรือ ห้างสรรพสินค้าใหญ่ๆ เพื่อให้เกิดความเท่าเทียม เป็นต้น
@@ -686,35 +686,35 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	รวม	รวม	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=include|Translit=
 2	ทั้ง	ทั้ง	ADP	_	_	4	mark	_	SpaceAfter=No|Gloss=|Translit=
-3	จะ	จะ	ADV	_	_	4	advmod	_	SpaceAfter=No|Gloss=|Translit=
+3	จะ	จะ	ADV	_	_	4	advmod	_	SpaceAfter=No|Gloss=will(express the future time)|Translit=
 4	เสนอ	เสนอ	VERB	_	_	1	advcl	_	SpaceAfter=No|Gloss=offer|Translit=
 5	ให้	ให้	VERB	_	_	4	xcomp	_	SpaceAfter=No|Gloss=give|Translit=
 6	มี	มี	VERB	_	_	5	compound:svc	_	SpaceAfter=No|Gloss=have|Translit=
 7	การ	การ	NOUN	_	NounType=Nmlz	6	nsubj	_	SpaceAfter=No|Gloss=a thing to be done(nominalizer)|Translit=
-8	เก็บ	เก็บ	VERB	_	_	7	acl	_	SpaceAfter=No|Gloss=|Translit=
+8	เก็บ	เก็บ	VERB	_	_	7	acl	_	SpaceAfter=No|Gloss=collect|Translit=
 9	ค่า	ค่า	NOUN	_	_	8	obj	_	SpaceAfter=No|Gloss=|Translit=
 10	ขยะ	ขยะ	NOUN	_	_	9	nmod	_	SpaceAfter=No|Gloss=garbage|Translit=
 11	สำหรับ	สำหรับ	ADP	_	_	12	case	_	SpaceAfter=No|Gloss=for|Translit=
 12	ทุน	ทุน	NOUN	_	_	7	nmod	_	SpaceAfter=No|Gloss=|Translit=
-13	ใหญ่	ใหญ่	VERB	_	_	12	acl	_	SpaceAfter=No|Gloss=big|Translit=
-14	หรือ	หรือ	CCONJ	_	_	15	cc	_	SpaceAfter=No|Gloss=or|Translit=
+13	ใหญ่	ใหญ่	VERB	_	_	12	acl	_	SpaceAfter=No|Gloss=be big|Translit=
+14	หรือ	หรือ	CCONJ	_	_	15	cc	_	CorrectSpaceAfter=No|Gloss=or|Translit=
 15	ห้าง	ห้าง	NOUN	_	_	12	conj	_	SpaceAfter=No|Gloss=|Translit=
 16	สรรพ	สรรพ	DET	_	_	17	det	_	SpaceAfter=No|Gloss=|Translit=
 17	สินค้า	สินค้า 	NOUN	_	_	15	nmod	_	SpaceAfter=No|Gloss=product|Translit=
-18	ใหญ่	ใหญ่	VERB	_	_	15	acl	_	SpaceAfter=No|Gloss=big|Translit=
-19	ๆ	ๆ	SYM	_	_	18	compound:redup	_	SpaceAfter=No|Gloss=big|Translit=
+18	ใหญ่	ใหญ่	VERB	_	_	15	acl	_	SpaceAfter=No|CorrectSpaceAfter=Yes|Gloss=be big|Translit=
+19	ๆ	ๆ	SYM	_	ExtPos=VERB	18	compound:redup	_	Gloss=be big|Translit=
 20	เพื่อ	เพื่อ	ADP	_	_	21	mark	_	SpaceAfter=No|Gloss=for|Translit=
 21	ให้	ให้	VERB	_	_	7	acl	_	SpaceAfter=No|Gloss=give|Translit=
 22	เกิด	เกิด	VERB	_	_	21	compound:svc	_	SpaceAfter=No|Gloss=|Translit=
 23	ความ	ความ	NOUN	_	NounType=Nmlz	22	obl:arg	_	SpaceAfter=No|Gloss=condition(nominalizer)|Translit=
-24	เท่าเทียม	เท่าเทียม	VERB	_	_	23	acl	_	SpaceAfter=No|Gloss=|Translit=
-25	เป็น	เป็น	ADP	_	_	26	case	_	SpaceAfter=No|Gloss=|Translit=
-26	ต้น	ต้น	NOUN	_	_	7	nmod	_	_
+24	เท่าเทียม	เท่าเทียม	VERB	_	_	23	acl	_	Gloss=|Translit=
+25	เป็น	เป็น	ADP	_	_	26	case	_	SpaceAfter=No|Gloss=as|Translit=
+26	ต้น	ต้น	NOUN	_	_	7	nmod	_	Gloss=beginning|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_24
 # text = เมื่อถามถึงผลการสำรวจของนิด้าโพล ที่ในพื้นที่ จ.อุดรธานี ที่พรรคก้าวไกล มาเป็นอันดับ 2 รองจากพรรคเพื่อไทย
@@ -724,10 +724,10 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
-1	เมื่อ	เมื่อ	NOUN	_	_	2	obl	_	SpaceAfter=No|Gloss=|Translit=
+1	เมื่อ	เมื่อ	NOUN	_	_	2	obl	_	SpaceAfter=No|Gloss=session|Translit=
 2	ถาม	ถาม	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=ask|Translit=
 3	ถึง	ถึง	ADP	_	_	4	case	_	SpaceAfter=No|Gloss=to|Translit=
 4	ผล	ผล	NOUN	_	_	2	obl	_	SpaceAfter=No|Gloss=result|Translit=
@@ -735,25 +735,25 @@
 6	สำรวจ	สำรวจ	VERB	_	_	5	acl	_	SpaceAfter=No|Gloss=survey|Translit=
 7	ของ	ของ	ADP	_	_	9	case	_	SpaceAfter=No|Gloss=of|Translit=
 8	นิด้า	นิด้า	PROPN	_	_	9	nmod	_	SpaceAfter=No|Gloss=NIDA|Translit=
-9	โพล	โพล	NOUN	_	Foreign=Yes	5	nmod	_	SpaceAfter=No|Gloss=poll|Translit=
+9	โพล	โพล	NOUN	_	Foreign=Yes	5	nmod	_	Gloss=poll|Translit=
 10	ที่	ที่	ADP	_	_	12	dep	_	SpaceAfter=No|Gloss=at|Translit=
 11	ใน	ใน	ADP	_	_	12	case	_	SpaceAfter=No|Gloss=in|Translit=
-12	พื้นที่	พื้นที่	NOUN	_	_	5	nmod	_	SpaceAfter=No|Gloss=|Translit=
+12	พื้นที่	พื้นที่	NOUN	_	_	5	nmod	_	Gloss=area|Translit=
 13	จ.	จ.	NOUN	_	Abbr=Yes	12	nmod	_	SpaceAfter=No|Gloss=province|Translit=
-14	อุดรธานี	อุดรธานี	PROPN	_	_	13	nmod	_	SpaceAfter=No|Gloss=Udonthani|Translit=
-15	ที่	ที่	PRON	_	_	19	obl	_	SpaceAfter=No|Gloss=that(REL)|Translit=
+14	อุดรธานี	อุดรธานี	PROPN	_	_	13	nmod	_	Gloss=Udonthani|Translit=
+15	ที่	ที่	PRON	_	PronType=Rel	19	obl	_	SpaceAfter=No|Gloss=that(REL)|Translit=
 16	พรรค	พรรค	NOUN	_	_	19	nsubj	_	SpaceAfter=No|Gloss=party|Translit=
-17	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	16	nmod	_	SpaceAfter=No|Gloss=|Translit=
-18	ไกล	ไกล	VERB	_	_	17	advcl	_	SpaceAfter=No|Gloss=far|Translit=
+17	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	16	nmod	_	SpaceAfter=No|Gloss=tread|Translit=
+18	ไกล	ไกล	VERB	_	_	17	advcl	_	Gloss=be far|Translit=
 19	มา	มา	VERB	_	_	12	acl:relcl	_	SpaceAfter=No|Gloss=come|Translit=
-20	เป็น	เป็น	AUX	_	_	21	cop	_	SpaceAfter=No|Gloss=BE|Translit=
-21	อันดับ	อันดับ	NOUN	_	_	19	compound:svc	_	SpaceAfter=No|Gloss=|Translit=
-22	2	2	NUM	_	_	21	nmod	_	SpaceAfter=No|Gloss=2|Translit=
+20	เป็น	เป็น	AUX	_	_	21	cop	_	SpaceAfter=No|Gloss=be|Translit=
+21	อันดับ	อันดับ	NOUN	_	_	19	compound:svc	_	Gloss=|Translit=
+22	2	2	NUM	_	_	21	nmod	_	Gloss=2|Translit=
 23	รอง	รอง	VERB	_	_	21	acl	_	SpaceAfter=No|Gloss=|Translit=
 24	จาก	จาก	ADP	_	_	25	case	_	SpaceAfter=No|Gloss=from|Translit=
 25	พรรค	พรรค	NOUN	_	_	23	obl	_	SpaceAfter=No|Gloss=party|Translit=
 26	เพื่อ	เพื่อ	ADP	_	_	27	case	_	SpaceAfter=No|Gloss=for|Translit=
-27	ไทย	ไทย	PROPN	_	ExtPos=PROPN	25	nmod	_	SpaceAfter=No|Gloss=Thai|Translit=
+27	ไทย	ไทย	PROPN	_	ExtPos=PROPN	25	nmod	_	Gloss=Thai|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_25
 # text = นายพิธา กล่าวว่า ไม่หวั่นไหว 
@@ -763,15 +763,15 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	นาย	นาย	NOUN	_	_	3	nsubj	_	SpaceAfter=No|Gloss=Mister|Translit=
-2	พิธา	พิธา	PROPN	_	_	1	nmod	_	SpaceAfter=No|Gloss=|Translit=
+2	พิธา	พิธา	PROPN	_	_	1	nmod	_	Gloss=Pita|Translit=
 3	กล่าว	กล่าว	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=say|Translit=
-4	ว่า	ว่า	SCONJ	_	_	6	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
+4	ว่า	ว่า	SCONJ	_	_	6	mark	_	Gloss=that(COMP)|Translit=
 5	ไม่	ไม่	ADV	_	_	6	advmod	_	SpaceAfter=No|Gloss=not|Translit=
-6	หวั่นไหว	หวั่นไหว	VERB	_	_	3	ccomp	_	SpaceAfter=No|Gloss=|Translit=
+6	หวั่นไหว	หวั่นไหว	VERB	_	_	3	ccomp	_	Gloss=|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_26
 # text = ตั้งใจทำงานต่อเต็มที่ 
@@ -781,13 +781,13 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	ตั้งใจ	ตั้งใจ	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=|Translit=
 2	ทำงาน	ทำงาน	VERB	_	_	1	xcomp	_	SpaceAfter=No|Gloss=work|Translit=
 3	ต่อ	ต่อ	ADV	_	_	2	advmod	_	SpaceAfter=No|Gloss=|Translit=
-4	เต็มที่	เต็มที่	VERB	_	_	1	advcl	_	SpaceAfter=No|Gloss=|Translit=
+4	เต็มที่	เต็มที่	VERB	_	_	1	advcl	_	Gloss=|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_27
 # text = สำหรับตนโพลขึ้นไม่หลง โพลลงไม่ท้อ
@@ -797,7 +797,7 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	สำหรับ	สำหรับ	ADP	_	_	2	case	_	SpaceAfter=No|Gloss=for|Translit=
@@ -805,11 +805,11 @@
 3	โพล	โพล	NOUN	_	Foreign=Yes	4	nsubj	_	SpaceAfter=No|Gloss=poll|Translit=
 4	ขึ้น	ขึ้น	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=ascend|Translit=
 5	ไม่	ไม่	ADV	_	_	6	advmod	_	SpaceAfter=No|Gloss=not|Translit=
-6	หลง	หลง	VERB	_	_	4	advcl	_	SpaceAfter=No|Gloss=|Translit=
+6	หลง	หลง	VERB	_	_	4	advcl	_	Gloss=be conceited|Translit=
 7	โพล	โพล	NOUN	_	Foreign=Yes	8	nsubj	_	SpaceAfter=No|Gloss=poll|Translit=
 8	ลง	ลง	VERB	_	_	4	parataxis	_	SpaceAfter=No|Gloss=descend|Translit=
 9	ไม่	ไม่	ADV	_	_	10	advmod	_	SpaceAfter=No|Gloss=not|Translit=
-10	ท้อ	ท้อ	VERB	_	_	8	advcl	_	SpaceAfter=No|Gloss=|Translit=
+10	ท้อ	ท้อ	VERB	_	_	8	advcl	_	Gloss=be discouraged|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_28
 # text = เมื่อถามว่า ล่าสุด เพื่อไทย ประกาศความชัดเจนว่า จะไม่จับมือกับ พปชร. และรทสช. แน่นอน จะทำให้การจับมือระหว่างฝ่ายค้านเป็นไปได้มากขึ้นหรือไม่
@@ -819,29 +819,29 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	เมื่อ	เมื่อ	NOUN	_	_	2	obl	_	SpaceAfter=No|Gloss=|Translit=
 2	ถาม	ถาม	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=ask|Translit=
-3	ว่า	ว่า	SCONJ	_	_	8	mark	_	SpaceAfter=No|Gloss=that(REL)|Translit=
+3	ว่า	ว่า	SCONJ	_	_	8	mark	_	Gloss=that(REL)|Translit=
 4	ล่า	ล่า	ADV	_	_	8	advmod	_	SpaceAfter=No|Gloss=|Translit=
-5	สุด	สุด	ADV	_	_	4	advmod	_	_
+5	สุด	สุด	ADV	_	_	4	advmod	_	Gloss=|Translit=
 6	เพื่อ	เพื่อ	ADP	_	_	7	case	_	SpaceAfter=No|Gloss=for|Translit=
-7	ไทย	ไทย	PROPN	_	ExtPos=PROPN	8	nsubj	_	SpaceAfter=No|Gloss=Thai|Translit=
+7	ไทย	ไทย	PROPN	_	ExtPos=PROPN	8	nsubj	_	Gloss=Thai|Translit=
 8	ประกาศ	ประกาศ	VERB	_	_	22	csubj	_	SpaceAfter=No|Gloss=announce|Translit=
 9	ความ	ความ	NOUN	_	NounType=Nmlz	8	obj	_	SpaceAfter=No|Gloss=condition(nominalizer)|Translit=
 10	ชัดเจน	ชัดเจน	VERB	_	_	9	acl	_	SpaceAfter=No|Gloss=|Translit=
-11	ว่า	ว่า	SCONJ	_	_	14	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
+11	ว่า	ว่า	SCONJ	_	_	14	mark	_	Gloss=that(COMP)|Translit=
 12	จะ	จะ	ADV	_	_	14	advmod	_	SpaceAfter=No|Gloss=|Translit=
 13	ไม่	ไม่	ADV	_	_	14	advmod	_	SpaceAfter=No|Gloss=not|Translit=
 14	จับ	จับ	VERB	_	_	8	ccomp	_	SpaceAfter=No|Gloss=|Translit=
 15	มือ	มือ	NOUN	_	_	14	obj	_	SpaceAfter=No|Gloss=hands|Translit=
-16	กับ	กับ	ADP	_	_	17	cc	_	SpaceAfter=No|Gloss=with|Translit=
-17	พปชร.	พปชร.	PROPN	_	Abbr=Yes	14	obl	_	SpaceAfter=No|Gloss=|Translit=
+16	กับ	กับ	ADP	_	_	17	cc	_	Gloss=with|Translit=
+17	พปชร.	พปชร.	PROPN	_	Abbr=Yes	14	obl	_	Gloss=|Translit=
 18	และ	และ	CCONJ	_	_	19	cc	_	SpaceAfter=No|Gloss=and|Translit=
-19	รทสช.	รทสช.	PROPN	_	Abbr=Yes	17	conj	_	SpaceAfter=No|Gloss=|Translit=
-20	แน่นอน	แน่นอน	ADV	_	_	14	advmod	_	SpaceAfter=No|Gloss=certain|Translit=
+19	รทสช.	รทสช.	PROPN	_	Abbr=Yes	17	conj	_	Gloss=|Translit=
+20	แน่นอน	แน่นอน	ADV	_	_	14	advmod	_	Gloss=certainly|Translit=
 21	จะ	จะ	ADV	_	_	22	advmod	_	SpaceAfter=No|Gloss=|Translit=
 22	ทำให้	ทำให้	VERB	_	_	2	ccomp	_	SpaceAfter=No|Gloss=cause|Translit=
 23	การ	การ	NOUN	_	NounType=Nmlz	22	obj	_	SpaceAfter=No|Gloss=a thing to be done(nominalizer)|Translit=
@@ -855,7 +855,7 @@
 31	มาก	มาก	VERB	_	_	29	advcl	_	SpaceAfter=No|Gloss=very|Translit=
 32	ขึ้น	ขึ้น	ADV	_	_	31	advmod	_	SpaceAfter=No|Gloss=|Translit=
 33	หรือ	หรือ	CCONJ	_	_	34	cc	_	SpaceAfter=No|Gloss=or|Translit=
-34	ไม่	ไม่	ADV	_	_	22	conj	_	SpaceAfter=No|Gloss=not|Translit=
+34	ไม่	ไม่	ADV	_	_	22	conj	_	Gloss=not|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_29
 # text = นายพิธา กล่าวว่า ข้อเท็จจริงที่ได้รับฟังก็คือ นพ.ชลน่าน ศรีแก้ว หัวหน้าพรรคเพื่อไทย พูดในเวที จ.พิจิตร นับว่าเป็นจุดยืนที่ใกล้เคียงกับก้าวไกล แต่ในขณะเดียวกัน ก็ไม่ได้ทำให้จุดยืนของพรรคก้าวไกลหวั่นไหว หรือสับสนแต่อย่างใด 
@@ -865,47 +865,47 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	นาย	นาย	NOUN	_	_	3	nsubj	_	SpaceAfter=No|Gloss=Mister|Translit=
-2	พิธา	พิธา	PROPN	_	_	1	nmod	_	SpaceAfter=No|Gloss=|Translit=
+2	พิธา	พิธา	PROPN	_	_	1	nmod	_	Gloss=Pita|Translit=
 3	กล่าว	กล่าว	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=say|Translit=
-4	ว่า	ว่า	SCONJ	_	_	24	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
+4	ว่า	ว่า	SCONJ	_	_	24	mark	_	Gloss=that(COMP)|Translit=
 5	ข้อ	ข้อ	NOUN	_	_	24	nsubj	_	SpaceAfter=No|Gloss=|Translit=
 6	เท็จจริง	เท็จจริง	VERB	_	_	5	acl	_	SpaceAfter=No|Gloss=|Translit=
-7	ที่	ที่	PRON	_	_	8	obj	_	SpaceAfter=No|Gloss=that(REL)|Translit=
+7	ที่	ที่	PRON	_	PronType=Rel	8	obj	_	SpaceAfter=No|Gloss=that(REL)|Translit=
 8	ได้	ได้	VERB	_	_	5	acl:relcl	_	SpaceAfter=No|Gloss=|Translit=
 9	รับฟัง	รับฟัง	VERB	_	_	8	xcomp	_	SpaceAfter=No|Gloss=|Translit=
 10	ก็	ก็	PART	_	_	19	discourse	_	SpaceAfter=No|Gloss=|Translit=
-11	คือ	คือ	CCONJ	_	_	19	cc	_	SpaceAfter=No|Gloss=|Translit=
+11	คือ	คือ	CCONJ	_	_	19	cc	_	Gloss=namely|Translit=
 12	นพ.	นพ.	NOUN	_	Abbr=Yes	19	nsubj	_	SpaceAfter=No|Gloss=Doctor|Translit=
-13	ชลน่าน	ชลน่าน	PROPN	_	_	12	nmod	_	SpaceAfter=No|Gloss=|Translit=
-14	ศรีแก้ว	ศรีแก้ว	PROPN	_	_	13	flat	_	SpaceAfter=No|Gloss=|Translit=
+13	ชลน่าน	ชลน่าน	PROPN	_	_	12	nmod	_	Gloss=|Translit=
+14	ศรีแก้ว	ศรีแก้ว	PROPN	_	_	13	flat	_	Gloss=|Translit=
 15	หัวหน้า	หัวหน้า	NOUN	_	_	12	appos	_	SpaceAfter=No|Gloss=chief|Translit=
 16	พรรค	พรรค	NOUN	_	_	15	nmod	_	SpaceAfter=No|Gloss=party|Translit=
 17	เพื่อ	เพื่อ	ADP	_	_	18	case	_	SpaceAfter=No|Gloss=for|Translit=
-18	ไทย	ไทย	PROPN	_	ExtPos=PROPN	16	nmod	_	SpaceAfter=No|Gloss=Thai|Translit=
+18	ไทย	ไทย	PROPN	_	ExtPos=PROPN	16	nmod	_	Gloss=Thai|Translit=
 19	พูด	พูด	VERB	_	_	5	conj	_	SpaceAfter=No|Gloss=speak|Translit=
 20	ใน	ใน	ADP	_	_	21	case	_	SpaceAfter=No|Gloss=in|Translit=
-21	เวที	เวที	NOUN	_	_	19	obl	_	SpaceAfter=No|Gloss=stage|Translit=
+21	เวที	เวที	NOUN	_	_	19	obl	_	Gloss=stage|Translit=
 22	จ.	จ.	NOUN	_	Abbr=Yes	21	nmod	_	SpaceAfter=No|Gloss=province|Translit=
-23	พิจิตร	พิจิตร	PROPN	_	_	22	nmod	_	SpaceAfter=No|Gloss=|Translit=
+23	พิจิตร	พิจิตร	PROPN	_	_	22	nmod	_	Gloss=|Translit=
 24	นับ	นับ	VERB	_	_	3	ccomp	_	SpaceAfter=No|Gloss=|Translit=
 25	ว่า	ว่า	SCONJ	_	_	27	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
-26	เป็น	เป็น	AUX	_	_	27	cop	_	SpaceAfter=No|Gloss=BE|Translit=
+26	เป็น	เป็น	AUX	_	_	27	cop	_	SpaceAfter=No|Gloss=be|Translit=
 27	จุดยืน	จุดยืน	NOUN	_	_	24	xcomp	_	SpaceAfter=No|Gloss=|Translit=
 28	ที่	ที่	PRON	_	_	29	nsubj	_	SpaceAfter=No|Gloss=that(REL)|Translit=
 29	ใกล้	ใกล้	VERB	_	_	27	acl:relcl	_	SpaceAfter=No|Gloss=|Translit=
 30	เคียง	เคียง	ADV	_	_	29	advmod	_	SpaceAfter=No|Gloss=|Translit=
 31	กับ	กับ	ADP	_	_	32	case	_	SpaceAfter=No|Gloss=with|Translit=
-32	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	29	obl	_	SpaceAfter=No|Gloss=|Translit=
-33	ไกล	ไกล	VERB	_	_	32	advcl	_	SpaceAfter=No|Gloss=far|Translit=
+32	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	29	obl	_	SpaceAfter=No|Gloss=tread|Translit=
+33	ไกล	ไกล	VERB	_	_	32	advcl	_	Gloss=be far|Translit=
 34	แต่	แต่	ADV	_	_	41	advmod	_	SpaceAfter=No|Gloss=but|Translit=
 35	ใน	ใน	ADP	_	_	36	case	_	SpaceAfter=No|Gloss=in|Translit=
 36	ขณะ	ขณะ	NOUN	_	_	41	obl	_	SpaceAfter=No|Gloss=|Translit=
 37	เดียว	เดียว	ADJ	_	_	36	amod	_	SpaceAfter=No|Gloss=same|Translit=
-38	กัน	กัน	ADV	_	_	37	advmod	_	SpaceAfter=No|Gloss=together|Translit=
+38	กัน	กัน	ADV	_	_	37	advmod	_	Gloss=together|Translit=
 39	ก็	ก็	ADV	_	_	41	advmod	_	SpaceAfter=No|Gloss=|Translit=
 40	ไม่	ไม่	ADV	_	_	41	advmod	_	SpaceAfter=No|Gloss=not|Translit=
 41	ได้	ได้	VERB	_	_	27	advcl	_	SpaceAfter=No|Gloss=|Translit=
@@ -913,14 +913,14 @@
 43	จุดยืน	จุดยืน	NOUN	_	_	42	obj	_	SpaceAfter=No|Gloss=|Translit=
 44	ของ	ของ	ADP	_	_	45	case	_	SpaceAfter=No|Gloss=of|Translit=
 45	พรรค	พรรค	NOUN	_	_	43	nmod	_	SpaceAfter=No|Gloss=party|Translit=
-46	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	45	nmod	_	SpaceAfter=No|Gloss=|Translit=
-47	ไกล	ไกล	VERB	_	_	46	advcl	_	SpaceAfter=No|Gloss=far|Translit=
-48	หวั่นไหว	หวั่นไหว	VERB	_	_	42	xcomp	_	SpaceAfter=No|Gloss=|Translit=
+46	ก้าว	ก้าว	VERB	_	ExtPos=PROPN	45	nmod	_	SpaceAfter=No|Gloss=tread|Translit=
+47	ไกล	ไกล	VERB	_	_	46	advcl	_	SpaceAfter=No|Gloss=be far|Translit=
+48	หวั่นไหว	หวั่นไหว	VERB	_	_	42	xcomp	_	Gloss=|Translit=
 49	หรือ	หรือ	CCONJ	_	_	50	cc	_	SpaceAfter=No|Gloss=or|Translit=
 50	สับสน	สับสน	VERB	_	_	48	conj	_	SpaceAfter=No|Gloss=confused|Translit=
 51	แต่	แต่	ADP	_	_	52	case	_	SpaceAfter=No|Gloss=but|Translit=
 52	อย่าง	อย่าง	NOUN	_	_	41	obl	_	SpaceAfter=No|Gloss=|Translit=
-53	ใด	ใด	ADJ	_	_	52	amod	_	SpaceAfter=No|Gloss=|Translit=
+53	ใด	ใด	ADJ	_	_	52	amod	_	Gloss=|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_30
 # text = จุดยืนของเราที่พูดมาโดยตลอด คือ พรรคร่วมฝ่ายค้านถ้ารวมพลังขั้วประชาธิปไตย สามารถที่จะสร้างความเปลี่ยนแปลงให้กับประเทศไทยได้มากที่สุด
@@ -930,30 +930,30 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	จุดยืน	จุดยืน	NOUN	_	_	0	root	_	SpaceAfter=No|Gloss=|Translit=
 2	ของ	ของ	ADP	_	_	3	case	_	SpaceAfter=No|Gloss=of|Translit=
 3	เรา	เรา	PRON	_	Person=1|PronType=Prs	1	nmod	_	SpaceAfter=No|Gloss=we|Translit=
-4	ที่	ที่	PRON	_	_	5	obj	_	SpaceAfter=No|Gloss=that(REL)|Translit=
+4	ที่	ที่	PRON	_	PronType=Rel	5	obj	_	SpaceAfter=No|Gloss=that(REL)|Translit=
 5	พูด	พูด	VERB	_	_	1	acl:relcl	_	SpaceAfter=No|Gloss=speak|Translit=
 6	มา	มา	ADV	_	_	5	advmod	_	SpaceAfter=No|Gloss=|Translit=
 7	โดย	โดย	SCONJ	_	_	8	mark	_	SpaceAfter=No|Gloss=with|Translit=
-8	ตลอด	ตลอด	VERB	_	_	5	advcl	_	SpaceAfter=No|Gloss=|Translit=
-9	คือ	คือ	CCONJ	_	_	19	cc	_	SpaceAfter=No|Gloss=|Translit=
+8	ตลอด	ตลอด	VERB	_	_	5	advcl	_	Gloss=|Translit=
+9	คือ	คือ	CCONJ	_	_	19	cc	_	Gloss=namely|Translit=
 10	พรรค	พรรค	NOUN	_	_	19	nsubj	_	SpaceAfter=No|Gloss=party|Translit=
 11	ร่วม	ร่วม	VERB	_	_	10	acl	_	SpaceAfter=No|Gloss=|Translit=
 12	ฝ่าย	ฝ่าย	NOUN	_	_	10	nmod	_	SpaceAfter=No|Gloss=|Translit=
 13	ค้าน	ค้าน	VERB	_	_	12	acl	_	SpaceAfter=No|Gloss=|Translit=
 14	ถ้า	ถ้า	ADP	_	_	15	mark	_	SpaceAfter=No|Gloss=if|Translit=
-15	รวม	รวม	VERB	_	_	19	advcl	_	SpaceAfter=No|Gloss=|Translit=
+15	รวม	รวม	VERB	_	_	19	advcl	_	SpaceAfter=No|Gloss=combine|Translit=
 16	พลัง	พลัง	NOUN	_	_	15	obj	_	SpaceAfter=No|Gloss=power|Translit=
 17	ขั้ว	ขั้ว	NOUN	_	_	16	nmod	_	SpaceAfter=No|Gloss=|Translit=
-18	ประชาธิปไตย	ประชาธิปไตย	NOUN	_	_	17	nmod	_	SpaceAfter=No|Gloss=democracy|Translit=
-19	สามารถ	สามารถ	VERB	_	_	1	conj	_	SpaceAfter=No|Gloss=|Translit=
+18	ประชาธิปไตย	ประชาธิปไตย	NOUN	_	_	17	nmod	_	Gloss=democracy|Translit=
+19	สามารถ	สามารถ	VERB	_	_	1	conj	_	SpaceAfter=No|Gloss=be able to|Translit=
 20	ที่	ที่	SCONJ	_	_	22	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
-21	จะ	จะ	ADV	_	_	22	advmod	_	SpaceAfter=No|Gloss=|Translit=
+21	จะ	จะ	ADV	_	_	22	advmod	_	SpaceAfter=No|Gloss=will(express the future time)|Translit=
 22	สร้าง	สร้าง	VERB	_	_	19	xcomp	_	SpaceAfter=No|Gloss=build|Translit=
 23	ความ	ความ	NOUN	_	NounType=Nmlz	22	obj	_	SpaceAfter=No|Gloss=condition(nominalizer)|Translit=
 24	เปลี่ยนแปลง	เปลี่ยนแปลง	VERB	_	_	23	acl	_	SpaceAfter=No|Gloss=change|Translit=
@@ -964,7 +964,7 @@
 29	ได้	ได้	VERB	_	_	22	advcl	_	SpaceAfter=No|Gloss=|Translit=
 30	มาก	มาก	VERB	_	_	22	advcl	_	SpaceAfter=No|Gloss=very|Translit=
 31	ที่	ที่	SCONJ	_	_	32	mark	_	SpaceAfter=No|Gloss=|Translit=
-32	สุด	สุด	VERB	_	_	30	advcl	_	_
+32	สุด	สุด	VERB	_	_	30	advcl	_	Gloss=|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_31
 # text = เมื่อถามถึงกรณีมีฝ่ายตรงข้ามออกมาชูป้ายไม่เห็นด้วยเวลาหาเสียง 
@@ -974,24 +974,24 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
-1	เมื่อ	เมื่อ	NOUN	_	_	2	obl	_	SpaceAfter=No|Gloss=|Translit=
+1	เมื่อ	เมื่อ	NOUN	_	_	2	obl	_	SpaceAfter=No|Gloss=session|Translit=
 2	ถาม	ถาม	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=ask|Translit=
 3	ถึง	ถึง	ADP	_	_	4	case	_	SpaceAfter=No|Gloss=to|Translit=
 4	กรณี	กรณี	NOUN	_	_	2	obl	_	SpaceAfter=No|Gloss=case|Translit=
 5	มี	มี	VERB	_	_	4	acl	_	SpaceAfter=No|Gloss=have|Translit=
 6	ฝ่าย	ฝ่าย	NOUN	_	_	5	nsubj	_	SpaceAfter=No|Gloss=|Translit=
-7	ตรงข้าม	ตรงข้าม	VERB	_	_	6	acl	_	SpaceAfter=No|Gloss=opposite|Translit=
-8	ออก	ออก	VERB	_	_	6	acl	_	SpaceAfter=No|Gloss=|Translit=
+7	ตรงข้าม	ตรงข้าม	VERB	_	_	6	acl	_	SpaceAfter=No|Gloss=be opposite|Translit=
+8	ออก	ออก	VERB	_	_	6	acl	_	SpaceAfter=No|Gloss=go out|Translit=
 9	มา	มา	VERB	_	_	8	compound:svc	_	SpaceAfter=No|Gloss=come|Translit=
 10	ชู	ชู	VERB	_	_	9	compound:svc	_	SpaceAfter=No|Gloss=|Translit=
-11	ป้าย	ป้าย	NOUN	_	_	10	obj	_	SpaceAfter=No|Gloss=|Translit=
+11	ป้าย	ป้าย	NOUN	_	_	10	obj	_	SpaceAfter=No|Gloss=banner|Translit=
 12	ไม่	ไม่	ADV	_	_	13	advmod	_	SpaceAfter=No|Gloss=not|Translit=
 13	เห็นด้วย	เห็นด้วย	VERB	_	_	8	advcl	_	SpaceAfter=No|Gloss=agree|Translit=
 14	เวลา	เวลา	NOUN	_	_	15	obl	_	SpaceAfter=No|Gloss=time|Translit=
-15	หาเสียง	หาเสียง	VERB	_	_	8	advcl	_	SpaceAfter=No|Gloss=|Translit=
+15	หาเสียง	หาเสียง	VERB	_	_	8	advcl	_	Gloss=|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_32
 # text = นายพิธา กล่าวว่า ไม่มีปัญหา เพราะเป็นพื้นที่สาธารณะ 
@@ -1001,20 +1001,20 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	นาย	นาย	NOUN	_	_	3	nsubj	_	SpaceAfter=No|Gloss=Mister|Translit=
-2	พิธา	พิธา	PROPN	_	_	1	nmod	_	SpaceAfter=No|Gloss=|Translit=
+2	พิธา	พิธา	PROPN	_	_	1	nmod	_	Gloss=Pita|Translit=
 3	กล่าว	กล่าว	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=say|Translit=
-4	ว่า	ว่า	SCONJ	_	_	6	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
+4	ว่า	ว่า	SCONJ	_	_	6	mark	_	Gloss=that(COMP)|Translit=
 5	ไม่	ไม่	ADV	_	_	6	advmod	_	SpaceAfter=No|Gloss=not|Translit=
 6	มี	มี	VERB	_	_	3	ccomp	_	SpaceAfter=No|Gloss=have|Translit=
-7	ปัญหา	ปัญหา	NOUN	_	_	6	obl:arg	_	SpaceAfter=No|Gloss=problem|Translit=
+7	ปัญหา	ปัญหา	NOUN	_	_	6	obl:arg	_	Gloss=problem|Translit=
 8	เพราะ	เพราะ	ADP	_	_	10	mark	_	SpaceAfter=No|Gloss=because|Translit=
-9	เป็น	เป็น	AUX	_	_	10	cop	_	SpaceAfter=No|Gloss=BE|Translit=
-10	พื้นที่	พื้นที่	NOUN	_	_	6	advcl	_	SpaceAfter=No|Gloss=|Translit=
-11	สาธารณะ	สาธารณะ	VERB	_	_	10	acl	_	SpaceAfter=No|Gloss=public|Translit=
+9	เป็น	เป็น	AUX	_	_	10	cop	_	SpaceAfter=No|Gloss=be|Translit=
+10	พื้นที่	พื้นที่	NOUN	_	_	6	advcl	_	SpaceAfter=No|Gloss=area|Translit=
+11	สาธารณะ	สาธารณะ	VERB	_	_	10	acl	_	Gloss=be public|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_33
 # text = ทุกคนมีสิทธิเสรีภาพในการแสดงออก 
@@ -1024,7 +1024,7 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	ทุก	ทุก	DET	_	_	2	det	_	SpaceAfter=No|Gloss=every|Translit=
@@ -1034,7 +1034,7 @@
 5	เสรีภาพ	เสรีภาพ	NOUN	_	_	4	conj	_	SpaceAfter=No|Gloss=freedom|Translit=
 6	ใน	ใน	ADP	_	_	7	case	_	SpaceAfter=No|Gloss=in|Translit=
 7	การ	การ	NOUN	_	NounType=Nmlz	4	nmod	_	SpaceAfter=No|Gloss=a thing to be done(nominalizer)|Translit=
-8	แสดงออก	แสดงออก	VERB	_	_	7	acl	_	SpaceAfter=No|Gloss=|Translit=
+8	แสดงออก	แสดงออก	VERB	_	_	7	acl	_	Gloss=|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_34
 # text = ตนได้ย้ำกับผู้สมัครว่า อย่าเสียสมาธิ 
@@ -1044,7 +1044,7 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	ตน	ตน	PRON	_	Person=1|PronType=Prs	2	nsubj	_	SpaceAfter=No|Gloss=I|Translit=
@@ -1053,10 +1053,10 @@
 4	กับ	กับ	ADP	_	_	5	case	_	SpaceAfter=No|Gloss=with|Translit=
 5	ผู้	ผู้	NOUN	_	_	3	obl	_	SpaceAfter=No|Gloss=person|Translit=
 6	สมัคร	สมัคร	VERB	_	_	5	acl	_	SpaceAfter=No|Gloss=apply|Translit=
-7	ว่า	ว่า	SCONJ	_	_	9	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
+7	ว่า	ว่า	SCONJ	_	_	9	mark	_	Gloss=that(COMP)|Translit=
 8	อย่า	อย่า	ADV	_	_	9	advmod	_	SpaceAfter=No|Gloss=|Translit=
 9	เสีย	เสีย	VERB	_	_	3	ccomp	_	SpaceAfter=No|Gloss=|Translit=
-10	สมาธิ	สมาธิ	NOUN	_	_	9	obl:arg	_	SpaceAfter=No|Gloss=concentration|Translit=
+10	สมาธิ	สมาธิ	NOUN	_	_	9	obl:arg	_	Gloss=concentration|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_35
 # text = ส่วนงบที่มีการตั้งคำถามว่า จะเอามาจากไหนในการทำนโยบายต่างๆ 
@@ -1066,7 +1066,7 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
 1	ส่วน	ส่วน	NOUN	_	_	0	root	_	SpaceAfter=No|Gloss=|Translit=
@@ -1076,7 +1076,7 @@
 5	การ	การ	NOUN	_	NounType=Nmlz	4	obl:arg	_	SpaceAfter=No|Gloss=a thing to be done(nominalizer)|Translit=
 6	ตั้ง	ตั้ง	VERB	_	_	5	acl	_	SpaceAfter=No|Gloss=|Translit=
 7	คำถาม	คำถาม	NOUN	_	_	6	obl:arg	_	SpaceAfter=No|Gloss=question|Translit=
-8	ว่า	ว่า	SCONJ	_	_	10	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
+8	ว่า	ว่า	SCONJ	_	_	10	mark	_	Gloss=that(COMP)|Translit=
 9	จะ	จะ	ADV	_	_	10	advmod	_	SpaceAfter=No|Gloss=|Translit=
 10	เอา	เอา	VERB	_	_	6	ccomp	_	SpaceAfter=No|Gloss=|Translit=
 11	มา	มา	VERB	_	_	10	compound:svc	_	SpaceAfter=No|Gloss=come|Translit=
@@ -1086,8 +1086,8 @@
 15	การ	การ	NOUN	_	NounType=Nmlz	10	obl	_	SpaceAfter=No|Gloss=a thing to be done(nominalizer)|Translit=
 16	ทำ	ทำ	VERB	_	_	15	acl	_	SpaceAfter=No|Gloss=do|Translit=
 17	นโยบาย	นโยบาย	NOUN	_	_	16	obj	_	SpaceAfter=No|Gloss=policy|Translit=
-18	ต่าง	ต่าง	VERB	_	_	17	acl	_	SpaceAfter=No|Gloss=different|Translit=
-19	ๆ	ๆ	SYM	_	ExtPos=VERB	18	compound:redup	_	SpaceAfter=No|Gloss=different|Translit=
+18	ต่าง	ต่าง	VERB	_	_	17	acl	_	SpaceAfter=No|Gloss=be different|Translit=
+19	ๆ	ๆ	SYM	_	ExtPos=VERB	18	compound:redup	_	Gloss=be different|Translit=
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_36
 # text = เรา ยืนยันว่า มีเงินจ่ายทำได้จริง โดยเอามาจากงบของรัฐวิสาหกิจ งบกลาง และการรีดไขมันงบประมาณกองทัพ งบที่ไม่มีประโยชน์ การทำให้หวยขึ้นมาอยู่บนดิน เป็นต้น
@@ -1097,18 +1097,18 @@
 # tokenised_transcript =
 # phrase_type = sentence
 # sentence_position = body
-# genre = political_news_article
+# genre = political news
 # source = https://www.thairath.co.th/news/politic/2651950
 # year = 2023
-1	เรา	เรา	PRON	_	Person=1|PronType=Prs	2	nsubj	_	SpaceAfter=No|Gloss=we|Translit=
+1	เรา	เรา	PRON	_	Person=1|PronType=Prs	2	nsubj	_	CorrectSpaceAfter=No|Gloss=we|Translit=
 2	ยืนยัน	ยืนยัน	VERB	_	_	0	root	_	SpaceAfter=No|Gloss=insist|Translit=
-3	ว่า	ว่า	SCONJ	_	_	4	mark	_	SpaceAfter=No|Gloss=that(COMP)|Translit=
+3	ว่า	ว่า	SCONJ	_	_	4	mark	_	Gloss=that(COMP)|Translit=
 4	มี	มี	VERB	_	_	2	ccomp	_	SpaceAfter=No|Gloss=have|Translit=
 5	เงิน	เงิน	NOUN	_	_	4	obl:arg	_	SpaceAfter=No|Gloss=money|Translit=
 6	จ่าย	จ่าย	VERB	_	_	4	advcl	_	SpaceAfter=No|Gloss=pay|Translit=
 7	ทำ	ทำ	VERB	_	_	4	conj	_	SpaceAfter=No|Gloss=do|Translit=
-8	ได้	ได้	VERB	_	_	7	advcl	_	SpaceAfter=No|Gloss=|Translit=
-9	จริง	จริง	VERB	_	_	7	advcl	_	SpaceAfter=No|Gloss=real|Translit=
+8	ได้	ได้	VERB	_	_	7	advcl	_	SpaceAfter=No|Gloss=get(express potential)|Translit=
+9	จริง	จริง	VERB	_	_	7	advcl	_	Gloss=be real|Translit=
 10	โดย	โดย	SCONJ	_	_	11	mark	_	SpaceAfter=No|Gloss=with|Translit=
 11	เอา	เอา	VERB	_	_	4	advcl	_	SpaceAfter=No|Gloss=take|Translit=
 12	มา	มา	VERB	_	_	11	compound:svc	_	SpaceAfter=No|Gloss=come|Translit=
@@ -1116,21 +1116,21 @@
 14	งบ	งบ	NOUN	_	_	12	obl	_	SpaceAfter=No|Gloss=|Translit=
 15	ของ	ของ	ADP	_	_	16	case	_	SpaceAfter=No|Gloss=of|Translit=
 16	รัฐ	รัฐ	NOUN	_	_	14	obl	_	SpaceAfter=No|Gloss=|Translit=
-17	วิสาหกิจ	วิสาหกิจ	NOUN	_	_	16	nmod	_	SpaceAfter=No|Gloss=|Translit=
+17	วิสาหกิจ	วิสาหกิจ	NOUN	_	_	16	nmod	_	Gloss=|Translit=
 18	งบ	งบ	NOUN	_	_	14	conj	_	SpaceAfter=No|Gloss=|Translit=
-19	กลาง	กลาง	ADJ	_	_	18	amod	_	SpaceAfter=No|Gloss=|Translit=
+19	กลาง	กลาง	ADJ	_	_	18	amod	_	Gloss=|Translit=
 20	และ	และ	CCONJ	_	_	21	cc	_	SpaceAfter=No|Gloss=and|Translit=
 21	การ	การ	NOUN	_	NounType=Nmlz	14	conj	_	SpaceAfter=No|Gloss=a thing to be done(nominalizer)|Translit=
 22	รีด	รีด	VERB	_	_	21	acl	_	SpaceAfter=No|Gloss=|Translit=
 23	ไขมัน	ไขมัน	NOUN	_	_	22	obj	_	SpaceAfter=No|Gloss=fat|Translit=
 24	งบประมาณ	งบประมาณ	NOUN	_	_	23	nmod	_	SpaceAfter=No|Gloss=|Translit=
 25	กอง	กอง	NOUN	_	_	24	nmod	_	SpaceAfter=No|Gloss=|Translit=
-26	ทัพ	ทัพ	NOUN	_	_	25	nmod	_	SpaceAfter=No|Gloss=|Translit=
+26	ทัพ	ทัพ	NOUN	_	_	25	nmod	_	Gloss=|Translit=
 27	งบ	งบ	NOUN	_	_	14	conj	_	SpaceAfter=No|Gloss=|Translit=
-28	ที่	ที่	PRON	_	_	30	nsubj	_	SpaceAfter=No|Gloss=that(REL)|Translit=
+28	ที่	ที่	PRON	_	PronType=Rel	30	nsubj	_	SpaceAfter=No|Gloss=that(REL)|Translit=
 29	ไม่	ไม่	PART	_	_	30	advmod	_	SpaceAfter=No|Gloss=not|Translit=
 30	มี	มี	VERB	_	_	27	acl:relcl	_	SpaceAfter=No|Gloss=have|Translit=
-31	ประโยชน์	ประโยชน์	NOUN	_	_	30	obl:arg	_	SpaceAfter=No|Gloss=advantage|Translit=
+31	ประโยชน์	ประโยชน์	NOUN	_	_	30	obl:arg	_	Gloss=advantage|Translit=
 32	การ	การ	NOUN	_	NounType=Nmlz	14	conj	_	SpaceAfter=No|Gloss=a thing to be done(nominalizer)|Translit=
 33	ทำให้	ทำให้	VERB	_	_	32	acl	_	SpaceAfter=No|Gloss=cause|Translit=
 34	หวย	หวย	NOUN	_	_	33	obj	_	SpaceAfter=No|Gloss=lottery|Translit=
@@ -1138,6 +1138,6 @@
 36	มา	มา	VERB	_	_	35	compound:svc	_	SpaceAfter=No|Gloss=come|Translit=
 37	อยู่	อยู่	VERB	_	_	36	compound:svc	_	SpaceAfter=No|Gloss=stay|Translit=
 38	บน	บน	ADP	_	_	39	case	_	SpaceAfter=No|Gloss=on|Translit=
-39	ดิน	ดิน	NOUN	_	_	37	obl	_	SpaceAfter=No|Gloss=soil|Translit=
-40	เป็น	เป็น	ADP	_	_	41	case	_	SpaceAfter=No|Gloss=|Translit=
-41	ต้น	ต้น	NOUN	_	_	14	nmod	_	_
+39	ดิน	ดิน	NOUN	_	_	37	obl	_	Gloss=soil|Translit=
+40	เป็น	เป็น	ADP	_	_	41	case	_	SpaceAfter=No|Gloss=as|Translit=
+41	ต้น	ต้น	NOUN	_	_	14	nmod	_	Gloss=beginning|Translit=
