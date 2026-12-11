@@ -1,8 +1,8 @@
 # newdoc
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_1
-# text = เลือกตั้ง 2566 : "พิธา" เปิดตัวผู้สมัคร กทม.33 เขต 
+# text = เลือกตั้ง 2566 : "พิธา" เปิดตัวผู้สมัคร กทม.33 เขต
 # text_en = 
-# tokenised_text = เลือกตั้ง 2566 : " พิธา " เปิดตัว ผู้ สมัคร กทม. 33 เขต 
+# tokenised_text = เลือกตั้ง 2566 : " พิธา " เปิดตัว ผู้ สมัคร กทม. 33 เขต
 # tokenised_translit =
 # tokenised_transcript =
 # phrase_type = sentence
@@ -43,7 +43,7 @@
 7	"	"	PUNCT	_	_	5	punct	_	_
 
 # sent_id = Thai_Election_MoveForwardParty_2023_News3_3
-# text = "พิธา" หัวหน้าพรรคก้าวไกล นำเปิดตัวผู้สมัคร กทม.33 เขต 
+# text = "พิธา" หัวหน้าพรรคก้าวไกล นำเปิดตัวผู้สมัคร กทม.33 เขต
 # text_en = 
 # tokenised_text = " พิธา " หัวหน้า พรรค ก้าว ไกล นำ เปิดตัว ผู้ สมัคร กทม. 33 เขต
 # tokenised_translit =
